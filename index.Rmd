@@ -1,14 +1,11 @@
 ---
 title: "Connor C. Fausto"
 image: "CCF-Profile-Pic.png"
-mainfont: "Arial"
 links:
   - label: '`r fontawesome::fa("envelope", fill = "#305CDE")` Email'
     url: "mailto:cfausto@usc.edu"
   - label: '`r fontawesome::fa("graduation-cap", fill = "#305CDE")` CV'
     url: "Curriculum_Vitae_CV_cfausto-2026_v5_NoRefs.pdf"
-  - label: '`r fontawesome::fa("twitter", fill = "#305CDE")` Twitter'
-    url: "https://twitter.com/connfau"
   - label: '`r fontawesome::fa("linkedin", fill = "#305CDE")` LinkedIn'
     url: "https://www.linkedin.com/in/connor-fausto-187847128/"
   - label: '`r fontawesome::fa("github-square", fill = "#305CDE")` GitHub'
@@ -33,13 +30,13 @@ pal7 = "#305CDE" # Royal Blue
 ```
 
 ## <span style="color:  #305CDE;"> Bio</span>
-<br>
+
   Welcome to my page! I am a 4th year PhD Candidate at the Keck School of Medicine studying Development, Stem Cells, and Regenerative Medicine. I am highly interested in understanding the genetic regulatory networks and molecular signal pathways that drive developmental patterns, and hope to use these pathways to treat chronic disease and congenital abnormalities.
 
 ---
   
 ## <span style="color:  #305CDE;"> Research</span>
-<br>
+
 I currently  study  **<span style="color:  #305CDE;"> human kidney development in the laboratory of Dr. Nils O. Lindström</span>**, with an emphasis on the nephron (filtration unit of the kidney). I am specifically interested in the Wnt/β-catenin pathway's link to the nascent nephron's cell identities and morphogenetic features. Here I build off the Lindström laboratory's past atlases of human and mouse nephrogenesis to create regenerative cell types for therapeutic discovery and renal replacement therapy using human stem cell-derived kidney organoids (links to [human](https://sckidney.flatironinstitute.org/) and [mouse](https://cello.shinyapps.io/kidneycellexplorer/)). 
 
 My research interests focus on the **<span style="color:  #305CDE;"> biological properties that govern cell fate and multicellular development</span>**. I study this using the following strategies:
@@ -69,7 +66,7 @@ My research interests focus on the **<span style="color:  #305CDE;"> biological 
 ---
   
 ## <span style="color:  #305CDE;"> Technical Skills</span>
-  
+
 |  |  |
 |:------------------------------------------------|:--------------------|
 | `r fontawesome::fa("flask", fill = "#305CDE")` **Experimental**  | `r fontawesome::fa("bar-chart", fill = "#305CDE")` **Bioinformatic** |
@@ -86,7 +83,7 @@ My research interests focus on the **<span style="color:  #305CDE;"> biological 
 ---
 
 ## <span style="color:  #305CDE;"> Publications</span>
-<br>
+
 <div style="text-align: justify;">
 **<span style="color:  #305CDE;"> Connor C. Fausto^\*^</span>**, Fokion Glykofrydis^\*^, Navneet Kumar, Jack Schnell, Réka L. Csipán, Faith De Kuyper, Brendan Grubbs, Matthew Thornton, Michael Thompson, Enmian Chang, Xuduo Wen, Manuel Pelayo, MaryAnne Achieng, Anoothi Seth, Kelly Street Leonardo Morsut, Nils O. Lindström. Patterning human kidney organoids with synthetic Wnt-secreting organizers, **<span style="color:  #305CDE;"> Science</span>** (2026), DOI: 10.1126/science.adu9122 (<a href="https://pubmed.ncbi.nlm.nih.gov/42391378/">Link</a>)
 
@@ -111,7 +108,7 @@ Biao Huang^\*^, Zipeng Zeng^\*^, Sunghyun Kim^\*\*^, **<span style="color:  #305
 ---
   
 ## <span style="color:  #305CDE;"> Hobbies</span>
-<br>
+
 You can usually find me surfing, rock-climbing, or training brazilian jiu-jitsu! I also love cooking and yoga.
 
 ![Left: Joshua Tree Feb 2023; Topright: Manhattan Beach Winter 2019; Rightmiddle: Cobrinha BJJ April 2023; Bottomright: Malibu Jan 2023](CCF-Hobbies.png){width=90%}
