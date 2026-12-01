@@ -1,0 +1,10 @@
+body {
+  font-family: "Helvetica Neue", Arial, sans-serif;
+  font-size: 18px;
+}
+
+/* Optional: change code chunk font */
+code, pre {
+  font-family: "Fira Code", monospace;
+  font-size: 14px;
+}
