@@ -6,7 +6,7 @@ links:
   - label: '`r fontawesome::fa("envelope", fill = "#305CDE")` Email'
     url: "mailto:cfausto@usc.edu"
   - label: '`r fontawesome::fa("graduation-cap", fill = "#305CDE")` CV'
-    url: "https://bit.ly/CCF_CV_2023-07-06"
+    path: "Curriculum_Vitae_CV_cfausto-2026_v5_NoRefs.pdf"
   - label: '`r fontawesome::fa("twitter", fill = "#305CDE")` Twitter'
     url: "https://twitter.com/connfau"
   - label: '`r fontawesome::fa("linkedin", fill = "#305CDE")` LinkedIn'
@@ -72,7 +72,7 @@ My research interests focus on the **<span style="color:  #305CDE;"> biological 
   
 |  |  |
 |:------------------------------------------------|:--------------------|
-| `r fontawesome::fa("flask", fill = "#AFE9FE")` **Experimental**  | `r fontawesome::fa("bar-chart", fill = "#AFE9FE")` **Bioinformatic** |
+| `r fontawesome::fa("flask", fill = "#305CDE")` **Experimental**  | `r fontawesome::fa("bar-chart", fill = "#305CDE")` **Bioinformatic** |
 | hiPSC Cell Culture | R `r fontawesome::fa("r-project", fill = "gray")` |
 | Directed Organoid Differentiation | bash/linux/HPC `r fontawesome::fa("linux", fill = "gray")` |
 | Immunofluorescent Staining | sc/snRNA-seq |
