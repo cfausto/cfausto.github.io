@@ -6,7 +6,7 @@ links:
   - label: '`r fontawesome::fa("envelope", fill = "#305CDE")` Email'
     url: "mailto:cfausto@usc.edu"
   - label: '`r fontawesome::fa("graduation-cap", fill = "#305CDE")` CV'
-    path: "Curriculum_Vitae_CV_cfausto-2026_v5_NoRefs.pdf"
+    url: "Curriculum_Vitae_CV_cfausto-2026_v5_NoRefs.pdf"
   - label: '`r fontawesome::fa("twitter", fill = "#305CDE")` Twitter'
     url: "https://twitter.com/connfau"
   - label: '`r fontawesome::fa("linkedin", fill = "#305CDE")` LinkedIn'
