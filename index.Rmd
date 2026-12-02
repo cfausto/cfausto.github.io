@@ -85,24 +85,38 @@ My research interests focus on the **<span style="color:  #305CDE;"> biological 
 ## <span style="color:  #305CDE;"> Publications</span>
 
 <div style="text-align: justify;">
-**<span style="color:  #305CDE;"> Connor C. Fausto^\*^</span>**, Fokion Glykofrydis^\*^, Navneet Kumar, Jack Schnell, Réka L. Csipán, Faith De Kuyper, Brendan Grubbs, Matthew Thornton, Michael Thompson, Enmian Chang, Xuduo Wen, Manuel Pelayo, MaryAnne Achieng, Anoothi Seth, Kelly Street Leonardo Morsut, Nils O. Lindström. Patterning human kidney organoids with synthetic Wnt-secreting organizers, **<span style="color:  #305CDE;"> Science</span>** (2026), DOI: 10.1126/science.adu9122 (<a href="https://pubmed.ncbi.nlm.nih.gov/42391378/">Link</a>)
+**<span style="color:  #305CDE;"> Connor C. Fausto^\*^</span>**, Fokion Glykofrydis^\*^, Navneet Kumar, Jack Schnell, Réka L. Csipán, Faith De Kuyper, Brendan Grubbs, Matthew Thornton, Michael Thompson, Enmian Chang, Xuduo Wen, Manuel Pelayo, MaryAnne Achieng, Anoothi Seth, Kelly Street Leonardo Morsut, Nils O. Lindström.
+<br>
+Patterning human kidney organoids with synthetic Wnt-secreting organizers
+<br>
+**<span style="color:  #305CDE;"> Science</span>** (2026), DOI: 10.1126/science.adu9122 (<a href="https://pubmed.ncbi.nlm.nih.gov/42391378/">Link</a>)
 
 <br>
-MaryAnne A Achieng, Jack Schnell, **<span style="color:  #305CDE;"> Connor C. Fausto</span>**, Réka L. Csipán, Kari Koppitch, Matthew E. Thornton, Brendan H. Grubbs, Nils O. Lindström. Axial nephron fate switching demonstrates a plastic system tunable on demand, **<span style="color:  #305CDE;"> Nature Communications</span>** (2025), DOI: 10.1038/s41467-025-63290-9 (<a href="https://pubmed.ncbi.nlm.nih.gov/40855070/">Link</a>)
+MaryAnne A Achieng, Jack Schnell, **<span style="color:  #305CDE;"> Connor C. Fausto</span>**, Réka L. Csipán, Kari Koppitch, Matthew E. Thornton, Brendan H. Grubbs, Nils O. Lindström.
+<br>
+Axial nephron fate switching demonstrates a plastic system tunable on demand
+<br>
+**<span style="color:  #305CDE;"> Nature Communications</span>** (2025), DOI: 10.1038/s41467-025-63290-9 (<a href="https://pubmed.ncbi.nlm.nih.gov/40855070/">Link</a>)
 
 <br>
-Jack Schnell, Zhen Miao, MaryAnne Achieng, **<span style="color:  #305CDE;"> Connor C. Fausto</span>**, Kari Koppitch, Lola Takhirov, Victoria Wang, Faith De Kuyper, Biao Huang, Megan Schreiber, Pedro Medina, Matthew E. Thornton, Brendan Grubbs, Zhongwei Li, Junhyong Kim, Nils O. Lindström. Controlling nephron precursor differentiation to generate proximal-biased kidney organoids with emerging maturity, **<span style="color:  #305CDE;"> Nature Communications</span>** (2025), DOI: 10.1038/s41467-025-63107-9 (<a href="https://pubmed.ncbi.nlm.nih.gov/40885711/">Link</a>)
+Jack Schnell, Zhen Miao, MaryAnne Achieng, **<span style="color:  #305CDE;"> Connor C. Fausto</span>**, Kari Koppitch, Lola Takhirov, Victoria Wang, Faith De Kuyper, Biao Huang, Megan Schreiber, Pedro Medina, Matthew E. Thornton, Brendan Grubbs, Zhongwei Li, Junhyong Kim, Nils O. Lindström.
+<br>
+Controlling nephron precursor differentiation to generate proximal-biased kidney organoids with emerging maturity
+<br>
+**<span style="color:  #305CDE;"> Nature Communications</span>** (2025), DOI: 10.1038/s41467-025-63107-9 (<a href="https://pubmed.ncbi.nlm.nih.gov/40885711/">Link</a>)
 
 <br>
-Biao Huang^\*^, Zipeng Zeng^\*^, Sunghyun Kim^\*\*^, **<span style="color:  #305CDE;"> Connor C. Fausto^\*\*^</span>**, Kari Koppitch^\*\*^, **...** ,  Nils O. Lindström, Andrew P. McMahon, Zhongwei Li. Long-term expandable mouse and human-induced nephron progenitor cells enable kidney organoid maturation and modeling of plasticity and disease, **<span style="color:  #305CDE;"> Cell Stem Cell</span>** (2024), DOI: 10.1016/j.stem.2024.04.002 (<a href="https://pubmed.ncbi.nlm.nih.gov/38692273/">Link</a>)
+Biao Huang^\*^, Zipeng Zeng^\*^, Sunghyun Kim^\*\*^, **<span style="color:  #305CDE;"> Connor C. Fausto^\*\*^</span>**, Kari Koppitch^\*\*^, Hui Li, Zexu Li, Xi Chen, Jinjin Guo, Chennan C. Zhang, Tianyi Ma, Pedro Medina, Megan Schreiber, Mateo W. Xia, Ariel C. Vonk, Tianyuan Xiang, Tadrushi Patel, Yidan Li, Riana K. Parvez, Balint Der, Jyun Hao Chen, Zhenqing Liu, Matthew E. Thornton, Brendan H. Grubbs, Yarui Diao, Yali Dou, Ksenia Gnedeva, Qilong Ying, Nuria M. Pastor-Soler, Teng Fei, Kenneth R. Hallows,  Nils O. Lindström, Andrew P. McMahon, Zhongwei Li.
+<br>
+Long-term expandable mouse and human-induced nephron progenitor cells enable kidney organoid maturation and modeling of plasticity and disease
+<br>
+**<span style="color:  #305CDE;"> Cell Stem Cell</span>** (2024), DOI: 10.1016/j.stem.2024.04.002 (<a href="https://pubmed.ncbi.nlm.nih.gov/38692273/">Link</a>)
 
 </div>
 
 <br>
 <div style="text-align: right;">
-^\*^ co-first author
-<br>
-^\**^ co-second author
+^\*^ / ^\**^ contributed equally
 </div>
 
 ---
