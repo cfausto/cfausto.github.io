@@ -64,23 +64,6 @@ My research interests focus on the **<span style="color:  #305CDE;"> biological 
 | B.Sc. in Business Administration ||
   
 ---
-  
-## <span style="color:  #305CDE;"> Technical Skills</span>
-
-|  |  |
-|:------------------------------------------------|:--------------------|
-| `r fontawesome::fa("flask", fill = "#305CDE")` **Experimental**  | `r fontawesome::fa("bar-chart", fill = "#305CDE")` **Bioinformatic** |
-| hiPSC Cell Culture | R `r fontawesome::fa("r-project", fill = "gray")` |
-| Directed Organoid Differentiation | bash/linux/HPC `r fontawesome::fa("linux", fill = "gray")` |
-| Immunofluorescent Staining | sc/snRNA-seq |
-| Microsurgery Dissection (<100µm) | sc/snATAC-seq |
-| Live Tissue Imaging | ChIP-seq |
-| Confocal and Widefield Microscopy | bulkRNA-seq |
-| RNA Isolation and cDNA Synthesis | FIJI |
-| scRNA-seq library prep | Imaris |
-| Genotyping with PCR and Western blot ||
-  
----
 
 ## <span style="color:  #305CDE;"> Publications</span>
 
@@ -118,6 +101,23 @@ Long-term expandable mouse and human-induced nephron progenitor cells enable kid
 <div style="text-align: right;">
 ^\*^ / ^\**^ contributed equally
 </div>
+
+---
+  
+## <span style="color:  #305CDE;"> Technical Skills</span>
+
+|  |  |
+|:------------------------------------------------|:--------------------|
+| `r fontawesome::fa("flask", fill = "#305CDE")` **Experimental**  | `r fontawesome::fa("bar-chart", fill = "#305CDE")` **Bioinformatic** |
+| hiPSC Cell Culture | R `r fontawesome::fa("r-project", fill = "gray")` |
+| Directed Organoid Differentiation | bash/linux/HPC `r fontawesome::fa("linux", fill = "gray")` |
+| Immunofluorescent Staining | Spatial transcriptomics |
+| Microsurgery Dissection (<100µm) | sc/snRNA-seq |
+| Live Tissue Imaging | sc/snATAC-seq |
+| Confocal and Widefield Microscopy | ChIP-seq |
+| RNA Isolation and cDNA Synthesis | bulkRNA-seq |
+| scRNA-seq library prep | FIJI |
+| Genotyping with PCR and Western blot | Imaris |
 
 ---
   
