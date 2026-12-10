@@ -5,7 +5,7 @@ links:
   - label: '`r fontawesome::fa("envelope", fill = "#305CDE")` Email'
     url: "mailto:cfausto@usc.edu"
   - label: '`r fontawesome::fa("graduation-cap", fill = "#305CDE")` CV'
-    url: "Curriculum_Vitae_CV_cfausto-2026_v5_NoRefs.pdf"
+    url: "Curriculum_Vitae_CV_cfausto-2027_v3_github.pdf"
   - label: '`r fontawesome::fa("linkedin", fill = "#305CDE")` LinkedIn'
     url: "https://www.linkedin.com/in/connor-fausto-187847128/"
   - label: '`r fontawesome::fa("github-square", fill = "#305CDE")` GitHub'
@@ -31,7 +31,7 @@ pal7 = "#305CDE" # Royal Blue
 
 ## <span style="color:  #305CDE;"> Bio</span>
 
-  Welcome to my page! I am a 4th year PhD Candidate at the Keck School of Medicine studying Development, Stem Cells, and Regenerative Medicine. I am highly interested in understanding the genetic regulatory networks and molecular signal pathways that drive developmental patterns, and hope to use these pathways to treat chronic disease and congenital abnormalities.
+  Welcome to my page! I am a PhD Candidate at the University of Southern California studying Development, Stem Cells, and Regenerative Medicine. I am highly interested in understanding the genetic regulatory networks and molecular signal pathways that drive developmental patterns, and hope to use these pathways to treat chronic disease and congenital abnormalities.
 
 ---
   
