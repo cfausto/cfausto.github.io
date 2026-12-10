@@ -39,7 +39,7 @@ pal7 = "#305CDE" # Royal Blue
 
 I currently  study  **<span style="color:  #305CDE;"> human kidney development in the laboratory of Dr. Nils O. Lindström</span>**, with an emphasis on the nephron (filtration unit of the kidney). I am specifically interested in the Wnt/β-catenin pathway's link to the nascent nephron's cell identities and morphogenetic features. Here I build off the Lindström laboratory's past atlases of human and mouse nephrogenesis to create regenerative cell types for therapeutic discovery and renal replacement therapy using human stem cell-derived kidney organoids (links to [human](https://sckidney.flatironinstitute.org/) and [mouse](https://cello.shinyapps.io/kidneycellexplorer/)). 
 
-My research interests focus on the **<span style="color:  #305CDE;"> biological properties that govern cell fate and multicellular development</span>**. I study this using the following strategies:
+My research interests focus on the **<span style="color:  #305CDE;"> mechanisms that govern cell fate and multicellular development</span>**. I study this using the following strategies:
 
 * Spatial transcriptomics and single cell sequencing methods to decipher multicellular communication and lineage decisions
 * Human stem cell-derived organoid technology to reconstruct developmental programs, delineate progenitor plasticity, and identify/screen novel therapeutic targets
