@@ -129,4 +129,4 @@ You can usually find me surfing, rock-climbing, or training brazilian jiu-jitsu!
 
 --- 
 
-Last Updated: November 29th, 2026
+Last Updated: `r date()`
