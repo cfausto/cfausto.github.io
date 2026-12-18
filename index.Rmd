@@ -37,7 +37,7 @@ pal7 = "#305CDE" # Royal Blue
   
 ## <span style="color:  #305CDE;"> Research</span>
 
-I currently  study  **<span style="color:  #305CDE;"> human kidney development in the laboratory of Nils O. Lindström</span>**, with an emphasis on the nephron (filtration unit of the kidney). Here I deconstructed and reconstructed axial nephron patterning in the human kidney by (1) discovering a new anatomical axis in the nephron that describes WNT-mediated patterning and morpohgenesis and (2) restoring nephron patterning in kidney organoids with synthetic WNT organizers (PMID 42391378). This Ph.D. project presents a framework to engineer organoid patterning and morphogenesis from developmental principles. I also am involved in other Lindström lab projects regarding the pediatric cancer Wilms' tumor and the kidney regeneration following injury.
+I currently  study  **<span style="color:  #305CDE;"> human kidney development in the laboratory of Nils O. Lindström</span>**, with an emphasis on the nephron (filtration unit of the kidney). Here I discovered a new anatomical axis in the early nephron, and presented a framework to engineer organoid tissue architecture from developmental principles (PMID 42391378). I also am involved in other projects studying the pediatric cancer Wilms' tumor and kidney regeneration following injury.
 
 My research interests focus on the **<span style="color:  #305CDE;"> mechanisms that govern cell fate and multicellular development</span>**. I study this using the following strategies:
 
@@ -68,7 +68,7 @@ My research interests focus on the **<span style="color:  #305CDE;"> mechanisms 
 ## <span style="color:  #305CDE;"> Publications</span>
 
 <div style="text-align: justify;">
-[**<span style="color:  #305CDE;"> Connor C. Fausto^\*^</span>**]{.underline} , Fokion Glykofrydis^\*^, Navneet Kumar, Jack Schnell, Réka L. Csipán, Faith De Kuyper, Brendan Grubbs, Matthew Thornton, Michael Thompson, Enmian Chang, Xuduo Wen, Manuel Pelayo, MaryAnne Achieng, Anoothi Seth, Kelly Street Leonardo Morsut, Nils O. Lindström.
+**<span style="color:  #305CDE;"> Connor C. Fausto^\*^</span>**, Fokion Glykofrydis^\*^, Navneet Kumar, Jack Schnell, Réka L. Csipán, Faith De Kuyper, Brendan Grubbs, Matthew Thornton, Michael Thompson, Enmian Chang, Xuduo Wen, Manuel Pelayo, MaryAnne Achieng, Anoothi Seth, Kelly Street Leonardo Morsut, Nils O. Lindström.
 <br>
 Patterning human kidney organoids with synthetic Wnt-secreting organizers
 <br>
